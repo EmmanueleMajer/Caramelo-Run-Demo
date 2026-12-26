@@ -1,0 +1,452 @@
+[
+  {
+    "asset": "damp_beach_sand",
+    "file": "damp_beach_sand/damp_beach_sand_diff_1k.jpg",
+    "bytes": 686694,
+    "sha256": "99420d879aa16e6f262a83048bca7cd022e2b41533916d21cb5ccb97b1d3ff0c",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_beach_sand/damp_beach_sand_diff_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/damp_beach_sand",
+    "license": "CC0 1.0",
+    "official_api_md5": "7914af7bb383c00889e0838edd85f1a0"
+  },
+  {
+    "asset": "damp_beach_sand",
+    "file": "damp_beach_sand/damp_beach_sand_nor_gl_1k.jpg",
+    "bytes": 684809,
+    "sha256": "91e167ebe090703dc05861c296fa897e9e3ddb53227f108e29cc46688bf248b2",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_beach_sand/damp_beach_sand_nor_gl_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/damp_beach_sand",
+    "license": "CC0 1.0",
+    "official_api_md5": "7d27a3d1448b7b407a8644b32ee19fbc"
+  },
+  {
+    "asset": "damp_beach_sand",
+    "file": "damp_beach_sand/damp_beach_sand_rough_1k.jpg",
+    "bytes": 572464,
+    "sha256": "8c345e51e3b534d1aab90d233a1adc9e09f2e8ac466f9e231448117c388e3d60",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_beach_sand/damp_beach_sand_rough_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/damp_beach_sand",
+    "license": "CC0 1.0",
+    "official_api_md5": "071a074edf51f2cd9532f5ad9f838896"
+  },
+  {
+    "asset": "damp_beach_sand",
+    "file": "damp_beach_sand/damp_beach_sand_disp_1k.jpg",
+    "bytes": 283075,
+    "sha256": "ac90541c2b0cec8e276362e2ae2d71a1d8749461d1783b659b3502b017761425",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_beach_sand/damp_beach_sand_disp_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/damp_beach_sand",
+    "license": "CC0 1.0",
+    "official_api_md5": "3d588be29daf9a55b39bb2bd6643ac6b"
+  },
+  {
+    "asset": "aerial_grass_rock",
+    "file": "aerial_grass_rock/aerial_grass_rock_diff_1k.jpg",
+    "bytes": 666655,
+    "sha256": "57b8041bfe0d0f01430e4dbaad45e7ddddf0a9fc97317f90dbc51f7b0d9e1b5d",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/aerial_grass_rock",
+    "license": "CC0 1.0",
+    "official_api_md5": "e920ce36afd0abff000b8366d3d768d3"
+  },
+  {
+    "asset": "aerial_grass_rock",
+    "file": "aerial_grass_rock/aerial_grass_rock_nor_gl_1k.jpg",
+    "bytes": 904956,
+    "sha256": "1aa3e23bff453f152e089b9f83aa36b4901651e019f7e2ca01d5331a9bbbda78",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/aerial_grass_rock",
+    "license": "CC0 1.0",
+    "official_api_md5": "c8aa4c4f09b113cc7edef89ddeaccad9"
+  },
+  {
+    "asset": "aerial_grass_rock",
+    "file": "aerial_grass_rock/aerial_grass_rock_rough_1k.jpg",
+    "bytes": 362214,
+    "sha256": "b9f3f76aba74007f708333c0dbe73c52eb83ea0c4187a13e2e994f888a25114a",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_rough_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/aerial_grass_rock",
+    "license": "CC0 1.0",
+    "official_api_md5": "f78c5cdc565f990299ae7c5a81f68cf7"
+  },
+  {
+    "asset": "aerial_grass_rock",
+    "file": "aerial_grass_rock/aerial_grass_rock_disp_1k.jpg",
+    "bytes": 174116,
+    "sha256": "c2eb4b602346c28c1641b9976704e177542cca0452d5d96900c790cb58685d46",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_disp_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/aerial_grass_rock",
+    "license": "CC0 1.0",
+    "official_api_md5": "1c94b490268e4fca333e3d8d4afac033"
+  },
+  {
+    "asset": "concrete_wall_004",
+    "file": "concrete_wall_004/concrete_wall_004_diff_2k.jpg",
+    "bytes": 2014170,
+    "sha256": "f0d2060e3ef503a6458ed94c92d059d794be38b56b3a3965e113922a5947ee39",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_004/concrete_wall_004_diff_2k.jpg",
+    "source_asset": "https://polyhaven.com/a/concrete_wall_004",
+    "license": "CC0 1.0",
+    "official_api_md5": "ddbb015b684d730d368cc5830a5a5d9d"
+  },
+  {
+    "asset": "concrete_wall_004",
+    "file": "concrete_wall_004/concrete_wall_004_nor_gl_2k.jpg",
+    "bytes": 4317287,
+    "sha256": "c8df927b4923dabd7ea243f0bd497713ceefd43b8820ee0c2da05b8951e4ca80",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_004/concrete_wall_004_nor_gl_2k.jpg",
+    "source_asset": "https://polyhaven.com/a/concrete_wall_004",
+    "license": "CC0 1.0",
+    "official_api_md5": "b583fcf966d358a1d9ed48d7b424c9a8"
+  },
+  {
+    "asset": "concrete_wall_004",
+    "file": "concrete_wall_004/concrete_wall_004_rough_2k.jpg",
+    "bytes": 934210,
+    "sha256": "491ee32fb2a941f627dfd9dc3c5f46da2c3b941a3ba1ac698aa2ea0b0bdec3b6",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_004/concrete_wall_004_rough_2k.jpg",
+    "source_asset": "https://polyhaven.com/a/concrete_wall_004",
+    "license": "CC0 1.0",
+    "official_api_md5": "392f2d8d1816bf4f64a31edd49f9e64f"
+  },
+  {
+    "asset": "rock_01",
+    "file": "rock_01/rock_01_diff_2k.jpg",
+    "bytes": 3020379,
+    "sha256": "fe9013368539b5604602e64bfa48bef1a2a4c452fcb6894868fb556d0b14501c",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_01/rock_01_diff_2k.jpg",
+    "source_asset": "https://polyhaven.com/a/rock_01",
+    "license": "CC0 1.0",
+    "official_api_md5": "fd84a894b55e56b17bdfdeec99277f92"
+  },
+  {
+    "asset": "rock_01",
+    "file": "rock_01/rock_01_nor_gl_2k.jpg",
+    "bytes": 2989093,
+    "sha256": "70427a2c81f85c0e1ee4a147e273d028c3d0188bad2583f2509d6df9a3d55b89",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_01/rock_01_nor_gl_2k.jpg",
+    "source_asset": "https://polyhaven.com/a/rock_01",
+    "license": "CC0 1.0",
+    "official_api_md5": "1b75b6018dcaa4a6335b9a9b70352651"
+  },
+  {
+    "asset": "rock_01",
+    "file": "rock_01/rock_01_rough_2k.jpg",
+    "bytes": 1772336,
+    "sha256": "fad2e7353b9af032a36d394d33b23154ec7bce3371f9e9436cf318c5f863d64d",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_01/rock_01_rough_2k.jpg",
+    "source_asset": "https://polyhaven.com/a/rock_01",
+    "license": "CC0 1.0",
+    "official_api_md5": "cdaa2b58562517340a9c9d00757cb71d"
+  },
+  {
+    "asset": "rock_01",
+    "file": "rock_01/rock_01_disp_2k.jpg",
+    "bytes": 747303,
+    "sha256": "5e6dadb099cf98fc4e5bc58ac9cfc449e05db76068ce81ef75e893eb2c1b0bdc",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_01/rock_01_disp_2k.jpg",
+    "source_asset": "https://polyhaven.com/a/rock_01",
+    "license": "CC0 1.0",
+    "official_api_md5": "19ca38d27b059ba5a66b05e673c25e20"
+  },
+  {
+    "asset": "aerial_beach_01",
+    "file": "aerial_beach_01/aerial_beach_01_diff_2k.jpg",
+    "bytes": 457152,
+    "sha256": "1803d7e2861b304bea6d2e124dcd4c657fcb93843b84c17bb2db98ce48a87e4e",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_beach_01/aerial_beach_01_diff_2k.jpg",
+    "source_asset": "https://polyhaven.com/a/aerial_beach_01",
+    "license": "CC0 1.0",
+    "official_api_md5": "b06496ad69bc0587e03e9cbcf9a80d76"
+  },
+  {
+    "asset": "aerial_beach_01",
+    "file": "aerial_beach_01/aerial_beach_01_nor_gl_2k.jpg",
+    "bytes": 863847,
+    "sha256": "0f35185b7225fe2027897bb7e4586c7deb048817524f1ed104fdae7ce80bdc06",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_beach_01/aerial_beach_01_nor_gl_2k.jpg",
+    "source_asset": "https://polyhaven.com/a/aerial_beach_01",
+    "license": "CC0 1.0",
+    "official_api_md5": "fdf59672f1e41cd406c2107f6cea538d"
+  },
+  {
+    "asset": "aerial_beach_01",
+    "file": "aerial_beach_01/aerial_beach_01_rough_2k.jpg",
+    "bytes": 505596,
+    "sha256": "318b440c109de7411f9e7443f38ae3cf873f34e90afd762c931bae3b23426da2",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_beach_01/aerial_beach_01_rough_2k.jpg",
+    "source_asset": "https://polyhaven.com/a/aerial_beach_01",
+    "license": "CC0 1.0",
+    "official_api_md5": "e372484429ef0b815b5387429d199c6d"
+  },
+  {
+    "asset": "aerial_beach_01",
+    "file": "aerial_beach_01/aerial_beach_01_disp_2k.jpg",
+    "bytes": 514856,
+    "sha256": "73c4795adc4232511b1810995eb6740295ff6d713df5b57573f9413565231f20",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_beach_01/aerial_beach_01_disp_2k.jpg",
+    "source_asset": "https://polyhaven.com/a/aerial_beach_01",
+    "license": "CC0 1.0",
+    "official_api_md5": "da5a3a45f2a0d8450ed0ad65b66d7f02"
+  },
+  {
+    "asset": "sunflowers_puresky",
+    "file": "sunflowers_puresky/sunflowers_puresky_4k.hdr",
+    "bytes": 21248671,
+    "sha256": "d5bd90316896c6f9619f19752590f1ccac7b7190032aea28b808ccdbbc3b590e",
+    "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/sunflowers_puresky_4k.hdr",
+    "source_asset": "https://polyhaven.com/a/sunflowers_puresky",
+    "license": "CC0 1.0",
+    "official_api_md5": "7ca3349587930ac40b2eb7720e093839"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/island_tree_02_1k.gltf",
+    "bytes": 8545,
+    "sha256": "d8c5d9ead41cdbef91a648f40ff60470faa19eb3a7010e59e44cb1a01250f75d",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/island_tree_02/island_tree_02_1k.gltf",
+    "source_asset": "https://polyhaven.com/a/island_tree_02",
+    "license": "CC0 1.0",
+    "official_api_md5": "825057164e987894cbfc6c462977fa71"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_nor_gl_1k.jpg",
+    "bytes": 1157226,
+    "sha256": "1580d5a42d02f4ede51bfb03972ab0aef3d8acafbd3692276879171007bb70ec",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_nor_gl_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/island_tree_02",
+    "license": "CC0 1.0",
+    "official_api_md5": "d8b8bc86de9934a743fc9b0a5470e695"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_diff_1k.jpg",
+    "bytes": 738738,
+    "sha256": "8fc20397ab5d514c119d7a025868414d78e436138d3867a4b7ba12334a72ec3a",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_diff_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/island_tree_02",
+    "license": "CC0 1.0",
+    "official_api_md5": "b7435527d9628527ce47d89fc1468e9a"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_arm_1k.jpg",
+    "bytes": 688305,
+    "sha256": "ada61dd4fad023e699b6314b8b76590017b301719bf74ffc9e20b95893ed62b6",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_arm_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/island_tree_02",
+    "license": "CC0 1.0",
+    "official_api_md5": "e487f91bcb37a2a1109ef6234f1db27e"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_leaves_nor_gl_1k.jpg",
+    "bytes": 379443,
+    "sha256": "07ba461c0c95da4e49a42981766bdb6191d4c3c4d815796c082266dcc3cecdb8",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_leaves_nor_gl_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/island_tree_02",
+    "license": "CC0 1.0",
+    "official_api_md5": "a08ffb98b5ffb7dfa682e05a1639c642"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_leaves_diff_1k.jpg",
+    "bytes": 191886,
+    "sha256": "f56d762a1507754752abf164cc12acbc1e87ce87fa609ac44b98a1b0037c89d8",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_leaves_diff_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/island_tree_02",
+    "license": "CC0 1.0",
+    "official_api_md5": "1356cbb5a5dd1318f9f2a01eddbf03e1"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_leaves_arm_1k.jpg",
+    "bytes": 489476,
+    "sha256": "90da3a072dbcb052715b1313b9dbc69a4aa8a09a31a4b3868411a2bb51d72037",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_leaves_arm_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/island_tree_02",
+    "license": "CC0 1.0",
+    "official_api_md5": "27b06c4a53ff115ed7d51ee94e417257"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_branches_nor_gl_1k.jpg",
+    "bytes": 819101,
+    "sha256": "2d67393ba76a0f49cf965fa0c99d8c16268e71e87b1203d35539bfdb971a514e",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_branches_nor_gl_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/island_tree_02",
+    "license": "CC0 1.0",
+    "official_api_md5": "789084affb01f4a22290a848558f5e12"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_branches_diff_1k.jpg",
+    "bytes": 528304,
+    "sha256": "bee5ec22196e9e31ad0c95a5a9b4636571cc0124d5bb27a92f1e307d289cc60d",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_branches_diff_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/island_tree_02",
+    "license": "CC0 1.0",
+    "official_api_md5": "7792907fe2b2b748c129a2384192a579"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_branches_arm_1k.jpg",
+    "bytes": 484806,
+    "sha256": "9e3f82263247ce4f619692cea4c4f6fe9936ff465a86623481849062642c7d05",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_branches_arm_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/island_tree_02",
+    "license": "CC0 1.0",
+    "official_api_md5": "5b6f5b3838f4a8f60fea14fa3a3fef9f"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/island_tree_02.bin",
+    "bytes": 40686576,
+    "sha256": "427d69ccc1ea12d1fb9c6af89691563b4a097f39a6f34c15be6e45ef5e5fd4ce",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/island_tree_02/island_tree_02.bin",
+    "source_asset": "https://polyhaven.com/a/island_tree_02",
+    "license": "CC0 1.0",
+    "official_api_md5": "7fa9d6ee752b670cabb65053a5c6395b"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/modular_urban_apartments_facade_1k.gltf",
+    "bytes": 270799,
+    "sha256": "1a5a17dffd27fb9e1236dea7e51c4e0393a9d88ed0885a0621e67a37f80b27eb",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_1k.gltf",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "81f4252c7816d0e93149c1ca814134ff"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_arm_1k.jpg",
+    "bytes": 533411,
+    "sha256": "71c2ab6cfe97411f0111e99658b88cd22946abc96a3ed67051e06dab8dde5cb8",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_arm_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "4c5089bcf37a8dffce54b08dbbd18277"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_nor_gl_1k.jpg",
+    "bytes": 1003277,
+    "sha256": "79cebca9b98dcb62efc5474a2d236c98a34b7260b58a65db24e501acf60de66c",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_nor_gl_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "17cd57b1af85612484e1d5c04f3ae98c"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_nor_gl_1k.jpg",
+    "bytes": 544638,
+    "sha256": "e5bac0355cbacb09d4400398f7e5f159624fb0519d5c007b639da75e59137030",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_nor_gl_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "e946b86448a627db9d7672a6d2cd3430"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_diff_1k.jpg",
+    "bytes": 576336,
+    "sha256": "038083f96e63d92e6a30685f1a7f5b5b01a6448118dfecd6ed364d31088db7df",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_diff_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "f37a2e4d64b5d31e35c95b96f1346472"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_diff_1k.jpg",
+    "bytes": 553769,
+    "sha256": "62510c9e167363da1ff101b03d0c7705c74cb0e20bb02fc7bc0596f9da26ac8c",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_diff_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "065bcc1f7e4e9bb0cd79573f7cd6b5f3"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_arm_1k.jpg",
+    "bytes": 651756,
+    "sha256": "b3fe0aa9389d827afa4a29e15842209a6d8dadb86eca9a0b462c2c9fe4f58987",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_arm_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "4275d3cc004e0475c2ab0b8fcdac88d6"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_nor_gl_1k.jpg",
+    "bytes": 820776,
+    "sha256": "8a87d143725ec32951061b55935ffcef426755b0d11236d93e8b18cf94612498",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_nor_gl_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "613735836878414de4b3b1a8d07d53b9"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_nor_gl_1k.jpg",
+    "bytes": 850037,
+    "sha256": "65cf274a67914590329b67eb6d926377d5aa45fa326afb91caa8781a30c99160",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_nor_gl_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "a9b1ec2e41fa1b3e2c857109ced93963"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_arm_1k.jpg",
+    "bytes": 790231,
+    "sha256": "16c23388d22461b5fc8f2a879e5549bc1591d99e0da4f0c057fe2a49c458da38",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_arm_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "0e4c15b0cea8d5ffec1fef80f3398736"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_diff_1k.jpg",
+    "bytes": 499399,
+    "sha256": "10097392fa107eb3723fff229f1f9522dedd2f91e4bdc3eaac884325d42ddf8e",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_diff_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "6541ee4a6a9877338a54e70834ee620e"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/modular_urban_apartments_facade.bin",
+    "bytes": 8168772,
+    "sha256": "f041e71b6bd31864f20dd64d3a82519454a603c300686161e0349ff44f838bf2",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_urban_apartments_facade/modular_urban_apartments_facade.bin",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "e54b1de59041da0f44db64efb8bda8f6"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_arm_1k.jpg",
+    "bytes": 706292,
+    "sha256": "45a49a17b19b7d579237ec343b56ebee79ce1b06cb9d1179af8609d64ee1c27f",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_arm_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "b99d29cde37713e4cc19d65c7a13cf63"
+  },
+  {
+    "asset": "modular_urban_apartments_facade",
+    "file": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_diff_1k.jpg",
+    "bytes": 519200,
+    "sha256": "aac6cb79d9a3f73ad360077a439e1b81b1e919d6ace658a27225b20858bcad3c",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_diff_1k.jpg",
+    "source_asset": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "license": "CC0 1.0",
+    "official_api_md5": "04dc48f9569357117f07dcd811dffe99"
+  }
+]

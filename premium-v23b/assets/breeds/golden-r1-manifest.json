@@ -1,0 +1,84 @@
+{
+  "source_url": "https://grab3d.com/models/animals/golden-retriever/",
+  "license": "CC0; source provider discloses AI-assisted asset creation; original rig and clips retained, topology and root grounding adapted",
+  "sha256": "c2ae29877d49b6f06004cb3db53f5eddbdeac0e89e9f741c92e1bc86de88925d",
+  "bytes": 5660608,
+  "gltf_bounds_m": {
+    "min": [
+      -0.14121562242507935,
+      5.217339639784768e-05,
+      -0.549636721611023
+    ],
+    "max": [
+      0.14185597002506256,
+      0.6779910326004028,
+      0.550357460975647
+    ]
+  },
+  "forward": "+Z",
+  "triangles": 54000,
+  "joints": 46,
+  "mesh_count": 1,
+  "textures": 3,
+  "head": "head",
+  "neck": "neck1",
+  "clips": {
+    "eat": {
+      "frames": 101,
+      "floor_m": [
+        0.0009997186716645956,
+        0.0010003717616200447
+      ],
+      "first_m": 0.0009998891036957502,
+      "last_m": 0.0009997186716645956,
+      "movement_max_m": 0.42116884146112865,
+      "loop_joint_endpoint_delta_m": 1.5239681803306515e-06
+    },
+    "idle": {
+      "frames": 73,
+      "floor_m": [
+        0.0009996476583182812,
+        0.0010002225171774626
+      ],
+      "first_m": 0.0010000662878155708,
+      "last_m": 0.000999896670691669,
+      "movement_max_m": 0.24518925117353857,
+      "loop_joint_endpoint_delta_m": 0.09087975613996013
+    },
+    "run": {
+      "frames": 10,
+      "floor_m": [
+        0.0009997895685955882,
+        0.09787480533123016
+      ],
+      "first_m": 0.0627831369638443,
+      "last_m": 0.05072435736656189,
+      "movement_max_m": 0.5642536632950202,
+      "loop_joint_endpoint_delta_m": 0.101795601360269
+    },
+    "sit": {
+      "frames": 161,
+      "floor_m": [
+        0.0009997438173741102,
+        0.0010003631468862295
+      ],
+      "first_m": 0.0009999488247558475,
+      "last_m": 0.0009999081958085299,
+      "movement_max_m": 0.4877419183493416,
+      "loop_joint_endpoint_delta_m": 0.00024663243352990544
+    },
+    "walk": {
+      "frames": 17,
+      "floor_m": [
+        0.0009997368324548006,
+        0.0010001874761655927
+      ],
+      "first_m": 0.0009999943431466818,
+      "last_m": 0.0010001874761655927,
+      "movement_max_m": 0.375582523190566,
+      "loop_joint_endpoint_delta_m": 8.217284488059424e-07
+    }
+  },
+  "source_sha256": "ea6bbd0ef7d023dedfbe2390fc17e96eb78063b398ace7fb25d3a25d0c51dc8b",
+  "limitations": "Raw source not photo-real or motion-capture; visible fur texture/decimation seam artifacts in close-up; root grounding does not enforce per-paw IK; run contains natural aerial phases; game/physical mobile and user visual approval pending. No new breed released automatically."
+}

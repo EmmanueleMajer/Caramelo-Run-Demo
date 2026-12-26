@@ -1,0 +1,37 @@
+[
+  {
+    "file": "CC0-Source-Manifest.json",
+    "bytes": 22655,
+    "sha256": "b13f050ed62a0553c4e4079de6a47202da08072e46b4cf3c9b2f166e86c1f0b5"
+  },
+  {
+    "file": "CREDITOS-ORLA-E3-GLB.md",
+    "bytes": 3225,
+    "sha256": "0aadff6f9432a79cba78787fb77f03dbc8344e347ed78fe13563fc17aad8a245"
+  },
+  {
+    "file": "Copernicus-GLO30-Attribution.json",
+    "bytes": 1196,
+    "sha256": "97bc9692ecb6b0b6ff5a49ace4be4cf9861e5eefeda36c397233964ddcba9b95"
+  },
+  {
+    "file": "GLB-Isolation-Audit.json",
+    "bytes": 3317,
+    "sha256": "3dd0522e2d7d13ce6282739f0118030ff32671daee6f2b360511d6c7b48730f1"
+  },
+  {
+    "file": "Orla-E3-Chunk32m-High.glb",
+    "bytes": 34667528,
+    "sha256": "d50972c3937fe8744601470410954f1e9911a0e8cd6d5269db46c4181138859d"
+  },
+  {
+    "file": "Orla-E3-Chunk32m-Mobile.glb",
+    "bytes": 24751952,
+    "sha256": "b22a230a6b7524929e9d05d720cb201749b269defb0ea277bac2b0c1a0a61605"
+  },
+  {
+    "file": "Orla-E3-Horizonte.glb",
+    "bytes": 1966784,
+    "sha256": "2cf8df5aa62b7adcd960d13d38573a53de23d23113f27d21a3f2356340f945c4"
+  }
+]

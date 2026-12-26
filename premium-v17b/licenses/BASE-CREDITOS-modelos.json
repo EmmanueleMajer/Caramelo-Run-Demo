@@ -1,0 +1,86 @@
+[
+  {
+    "name": "civil-grab3d.glb",
+    "source": "https://grab3d.com/models/characters/man-in-t-shirt/",
+    "url": "https://grab3d.com/dl/man-in-t-shirt-rigged/man-in-t-shirt-rigged.glb",
+    "license": "CC0-1.0",
+    "credit": "Grab3D; AI-assisted; CC0",
+    "sha256": "fd28741177f5dda9942aa444b3035d11d07d80f7b70044445ececb1586d98d5f",
+    "size": 13316320,
+    "skins": 1,
+    "animations": [
+      "run",
+      "walk"
+    ],
+    "triangles": 300000,
+    "textures": 3
+  },
+  {
+    "name": "police-grab3d.glb",
+    "source": "https://grab3d.com/models/characters/police-officer/",
+    "url": "https://grab3d.com/dl/police-officer-rigged/police-officer-rigged.glb",
+    "license": "CC0-1.0",
+    "credit": "Grab3D; stylized AI-assisted; CC0",
+    "sha256": "e29c967602d9b13c4050aceb9dac413d17f98f072b8fbe2345bd47911e0753d6",
+    "size": 13320104,
+    "skins": 1,
+    "animations": [
+      "run",
+      "walk"
+    ],
+    "triangles": 267417,
+    "textures": 3
+  },
+  {
+    "name": "police-mint-static.glb",
+    "source": "https://mint.gg/free-3d-models/police-officer-character",
+    "url": "https://cdn.mint.gg/owned-artifacts/af64b75d85e436de51353cee491402878f0b1baf2263c816d9bc677ac7c3f185",
+    "license": "CC0-1.0",
+    "credit": "Mint AI-generated; CC0; static",
+    "sha256": "022ae7996030e5639f4a0506cfce9ee3114fff9e19e23ed53f0a5ff595cb6171",
+    "size": 1341560,
+    "skins": 0,
+    "animations": [],
+    "triangles": 18860,
+    "textures": 3
+  },
+  {
+    "name": "favela-mint.glb",
+    "source": "https://mint.gg/free-3d-models/favela-houses",
+    "url": "https://cdn.mint.gg/owned-artifacts/543dcac2b2363d616d8b792b7a3769321e51e524795e974c8ce2c35ccaa587d9",
+    "license": "CC0-1.0",
+    "credit": "Mint AI-generated; CC0",
+    "sha256": "e8c0026a8ff63e728fd2a881ede17c8d4986b8d508f66eabab27394c630e36e3",
+    "size": 3206448,
+    "skins": 0,
+    "animations": [],
+    "triangles": 19832,
+    "textures": 3
+  },
+  {
+    "name": "casa-mint.glb",
+    "source": "https://mint.gg/free-3d-models/brazilian-house",
+    "url": "https://cdn.mint.gg/owned-artifacts/3fc194c9a4f8a7b546153b63eab02c4554c62aea32d45f974b1f5ad2aa58190f",
+    "license": "CC0-1.0",
+    "credit": "Mint AI-generated; CC0",
+    "sha256": "0de427367664acf0ccda5ad34387e04e9c262c578e0e7b1a5cc75b9233e38c6e",
+    "size": 2416476,
+    "skins": 0,
+    "animations": [],
+    "triangles": 19664,
+    "textures": 3
+  },
+  {
+    "name": "civil-makehuman.glb",
+    "source": "https://www.innerscene.com/tools/library/3d-parts/run-sam-3d-person-animated-fa008c06",
+    "url": "https://www.innerscene.com/api/library/run-sam-3d-person-animated-fa008c06/download",
+    "license": "CC0-1.0",
+    "credit": "Innerscene adapted MakeHuman CC0; original animation",
+    "sha256": "aefd10cf6c61e091e9dd50d0fa1ef62a29a76c0ab0fa10ec7680211d2f25b1bc",
+    "size": 240256,
+    "skins": 0,
+    "animations": [],
+    "triangles": 3312,
+    "textures": 0
+  }
+]

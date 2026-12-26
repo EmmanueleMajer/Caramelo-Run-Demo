@@ -1,0 +1,137 @@
+{
+  "license": "Original Caramelo geometry and procedural PBR textures",
+  "assets": {
+    "cone": {
+      "bytes": 155504,
+      "triangles": 1472,
+      "dimensions_m": [
+        0.55,
+        0.55,
+        0.648
+      ],
+      "textures": 4,
+      "materials": 3
+    },
+    "post": {
+      "bytes": 131716,
+      "triangles": 2080,
+      "dimensions_m": [
+        0.44,
+        0.44,
+        1.05
+      ],
+      "textures": 2,
+      "materials": 4
+    },
+    "barrier": {
+      "bytes": 210104,
+      "triangles": 1620,
+      "dimensions_m": [
+        1.88,
+        0.59,
+        0.97
+      ],
+      "textures": 6,
+      "materials": 4
+    },
+    "crate": {
+      "bytes": 423220,
+      "triangles": 8940,
+      "dimensions_m": [
+        1.53,
+        1.266,
+        2.31
+      ],
+      "textures": 6,
+      "materials": 3
+    },
+    "can": {
+      "bytes": 116020,
+      "triangles": 2104,
+      "dimensions_m": [
+        0.418,
+        0.418,
+        0.473
+      ],
+      "textures": 2,
+      "materials": 3
+    },
+    "cart": {
+      "bytes": 307584,
+      "triangles": 5844,
+      "dimensions_m": [
+        1.381,
+        1.35,
+        2.3
+      ],
+      "textures": 4,
+      "materials": 6
+    },
+    "hole": {
+      "bytes": 165856,
+      "triangles": 2172,
+      "dimensions_m": [
+        1.505,
+        1.505,
+        0.11
+      ],
+      "textures": 4,
+      "materials": 4
+    },
+    "puddle": {
+      "bytes": 25960,
+      "triangles": 796,
+      "dimensions_m": [
+        1.32,
+        1.32,
+        0.024
+      ],
+      "textures": 0,
+      "materials": 2
+    },
+    "chest": {
+      "bytes": 143684,
+      "triangles": 1268,
+      "dimensions_m": [
+        0.81,
+        0.643,
+        0.635
+      ],
+      "textures": 4,
+      "materials": 4
+    },
+    "bench": {
+      "bytes": 107112,
+      "triangles": 1540,
+      "dimensions_m": [
+        2.05,
+        0.685,
+        1.05
+      ],
+      "textures": 2,
+      "materials": 2
+    },
+    "rail": {
+      "bytes": 174732,
+      "triangles": 1636,
+      "dimensions_m": [
+        2.46,
+        0.4,
+        1.158
+      ],
+      "textures": 4,
+      "materials": 2
+    },
+    "park_bin": {
+      "bytes": 179304,
+      "triangles": 2148,
+      "dimensions_m": [
+        0.619,
+        0.619,
+        0.825
+      ],
+      "textures": 4,
+      "materials": 4
+    }
+  }
+}

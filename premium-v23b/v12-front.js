@@ -1,0 +1,11 @@
+export function shouldAutoplayOpening(approved,reduced){return approved&&!reduced}
+export function wireFrontMenu({stage,opening,title,video,play,pause,skip,status,start,options,back,playGame,focusOptions,reduced,approved}){
+ let state='opening',timer=null;
+ const clear=()=>{if(timer!==null){clearTimeout(timer);timer=null}};
+ const showTitle=()=>{if(state!=='opening')return;state='title';clear();video?.pause();opening.hidden=true;title.hidden=false;stage.inert=true;start.focus()};
+ const enter=(direct)=>{if(state!=='title')return false;state='game';title.hidden=true;stage.inert=false;if(direct)playGame();else focusOptions();return true};
+ const tryPlay=()=>{if(state!=='opening'||!video||!play)return;clear();status.textContent=approved?'Abertura colonial · prévia animada':'Abertura opcional';play.hidden=true;let request;try{request=video.play()}catch{showTitle();return}Promise.resolve(request).then(()=>{if(state==='opening'){if(video.paused)play.hidden=false;else if(pause){pause.hidden=false;pause.textContent='Pausar abertura'}}}).catch(()=>{if(state==='opening'){play.hidden=false;if(pause)pause.hidden=true;status.textContent=approved?'Toque em Ver abertura, ou pule para o jogo.':'Toque em Ver abertura ou pule.'}});timer=setTimeout(()=>{if(state==='opening'&&video.readyState<2){play.hidden=false;status.textContent='Vídeo indisponível. Você pode pular e jogar.'}},5000)};
+ const initial=()=>{state='opening';stage.inert=true;opening.hidden=false;title.hidden=true;skip.focus();if(!video){status.textContent='Prévia jogável disponível.';return}if(shouldAutoplayOpening(approved,reduced()))tryPlay();else{if(play)play.hidden=false;if(pause)pause.hidden=true;status.textContent=approved?'Abertura disponível; toque para reproduzir ou pule.':'Abertura opcional. Toque para reproduzir ou pule.'}};
+ skip.onclick=showTitle;if(play)play.onclick=tryPlay;if(pause)pause.onclick=()=>{if(state!=='opening')return;if(video.paused){tryPlay()}else{video.pause();pause.textContent='Continuar abertura'}};if(video){video.onended=showTitle;video.onerror=showTitle;}start.onclick=()=>enter(true);options.onclick=()=>enter(false);if(back)back.onclick=()=>{if(state==='game'){state='title';stage.inert=true;title.hidden=false;start.focus()}};initial();
+ return {get state(){return state},showTitle,enter};
+}

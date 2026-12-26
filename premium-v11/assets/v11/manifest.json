@@ -1,0 +1,62 @@
+[
+  {
+    "file": "casa-far.glb",
+    "bytes": 223888,
+    "tris": 2500,
+    "skins": 0,
+    "clips": [],
+    "textureSize": 512,
+    "sha256": "7083ba86149f3ba7ddb114bb7bf4ad54d0b817d2ca2437c7200a9e5ec9212f3d"
+  },
+  {
+    "file": "casa-near.glb",
+    "bytes": 920504,
+    "tris": 11999,
+    "skins": 0,
+    "clips": [],
+    "textureSize": 1024,
+    "sha256": "35c4843cffeb83b7a64b42d6c4a3ca7697071755c1dde3d4aeb4791fe02299f1"
+  },
+  {
+    "file": "civil.glb",
+    "bytes": 2567320,
+    "tris": 45000,
+    "skins": 1,
+    "clips": [
+      "run",
+      "walk"
+    ],
+    "textureSize": 1024,
+    "sha256": "5f8526b8fb9cb7b2f369b62323f22964a7399799850bf46c5443627373caac60"
+  },
+  {
+    "file": "favela-far.glb",
+    "bytes": 271760,
+    "tris": 3500,
+    "skins": 0,
+    "clips": [],
+    "textureSize": 512,
+    "sha256": "26b9b190bab15a8ee335d0123d8c79ddd51391c7867f3f0d2b826a4781e9f38b"
+  },
+  {
+    "file": "favela-near.glb",
+    "bytes": 891788,
+    "tris": 12000,
+    "skins": 0,
+    "clips": [],
+    "textureSize": 1024,
+    "sha256": "bda633cbf1fc2466c3db722614d48d0fe9a89a8e7545a937498994d9af55125e"
+  },
+  {
+    "file": "police.glb",
+    "bytes": 3042516,
+    "tris": 45000,
+    "skins": 1,
+    "clips": [
+      "run",
+      "walk"
+    ],
+    "textureSize": 1024,
+    "sha256": "e8d1891a742ec4123ac5a102995fb5525dcee12a9ae2d6983b1fb12eb2085f2f"
+  }
+]

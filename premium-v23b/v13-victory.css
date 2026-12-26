@@ -1,0 +1,16 @@
+#victoryScreen{position:fixed;inset:0;z-index:45;display:grid;place-items:center;padding:max(14px,env(safe-area-inset-top)) 14px max(16px,env(safe-area-inset-bottom));color:#fff5d6;text-align:center;overflow:auto;background:radial-gradient(ellipse at 50% 45%,#102630d9 0%,#142a39b5 60%,#152b318c 100%);backdrop-filter:blur(3px)}
+#victoryScreen[hidden]{display:none!important}
+.victory-content{width:min(94vw,730px);padding:clamp(10px,3vw,32px);border-radius:28px;background:linear-gradient(135deg,#102b3acb,#172940bb);border:1px solid #ffd7758f;box-shadow:0 16px 60px #0007,0 0 46px #e2ad402e}
+.victory-eyebrow{font-size:clamp(12px,2.9vw,15px);letter-spacing:.16em;font-weight:850}
+.victory-icons{font-size:clamp(40px,9vw,70px);margin:8px 0 0;animation:victory-glow 4s ease-in-out infinite}
+#victoryScreen h2{font-size:clamp(34px,10vw,88px);letter-spacing:-.055em;line-height:1;margin:4px 0;color:#ffd16b;text-shadow:0 3px #9b5e18,0 6px 28px #e4ab48aa}
+.victory-congrats{font-size:clamp(18px,4.6vw,28px);font-weight:800;margin:10px 0;color:#fff6df}
+.victory-main{font-size:clamp(27px,6.5vw,46px);font-weight:950;color:#ffda75;text-shadow:0 2px 0 #8b581d}
+#victoryStats{font-size:16px;font-weight:700;margin:12px 0 18px}
+.victory-buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.victory-buttons button{font-size:clamp(16px,3.8vw,22px);font-weight:900;padding:15px 22px;min-height:54px;background:#112e42;color:#fff4d8;border:2px solid #e8d08b;border-radius:16px}
+#victoryAgain{background:linear-gradient(#fff0a8,#ffc04e);color:#103047;box-shadow:0 6px 0 #a86418;animation:button-breathe 3s ease-in-out infinite}
+.victory-buttons button:focus-visible{outline:4px solid #6ee3ee;outline-offset:5px}
+@keyframes victory-glow{0%,100%{filter:drop-shadow(0 0 4px #ffda75);transform:translateY(0)}50%{filter:drop-shadow(0 0 14px #ffda75);transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){#victoryAgain,.victory-icons{animation:none!important}}
+@media(max-height:500px) and (orientation:landscape){.victory-content{padding:8px}.victory-icons{font-size:28px}.victory-congrats{margin:4px 0}#victoryScreen h2{font-size:38px}.victory-main{font-size:26px}#victoryStats{margin:6px 0}.victory-buttons button{min-height:44px;padding:9px 18px}}

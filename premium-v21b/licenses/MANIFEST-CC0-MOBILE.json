@@ -1,0 +1,254 @@
+[
+  {
+    "file": "damp_beach_sand/diff.jpg",
+    "bytes": 175578,
+    "sha256": "9b0821e2238041fbecda7b4204ce00d83674b8c519ff73d7bdc8c134563ccd21",
+    "channel": "diff",
+    "width": 1024,
+    "height": 1024,
+    "color_space": "sRGB",
+    "source": {
+      "asset": "damp_beach_sand",
+      "file": "damp_beach_sand/damp_beach_sand_diff_1k.jpg",
+      "bytes": 686694,
+      "sha256": "99420d879aa16e6f262a83048bca7cd022e2b41533916d21cb5ccb97b1d3ff0c",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_beach_sand/damp_beach_sand_diff_1k.jpg",
+      "source_asset": "https://polyhaven.com/a/damp_beach_sand",
+      "license": "CC0 1.0",
+      "official_api_md5": "7914af7bb383c00889e0838edd85f1a0"
+    },
+    "transformation": "1K Lanczos + JPEG quality 86",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "damp_beach_sand/nor_gl.png",
+    "bytes": 1304066,
+    "sha256": "aa7cc2be4db338e0b42c0b277271319f47cda15e3a6f50375a19fc4bd40a8fed",
+    "channel": "nor_gl",
+    "width": 1024,
+    "height": 1024,
+    "color_space": "linear/non-color",
+    "source": {
+      "asset": "damp_beach_sand",
+      "file": "damp_beach_sand/damp_beach_sand_nor_gl_1k.jpg",
+      "bytes": 684809,
+      "sha256": "91e167ebe090703dc05861c296fa897e9e3ddb53227f108e29cc46688bf248b2",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_beach_sand/damp_beach_sand_nor_gl_1k.jpg",
+      "source_asset": "https://polyhaven.com/a/damp_beach_sand",
+      "license": "CC0 1.0",
+      "official_api_md5": "7d27a3d1448b7b407a8644b32ee19fbc"
+    },
+    "transformation": "1K Lanczos + normal renormalization and lossless PNG",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "damp_beach_sand/rough.jpg",
+    "bytes": 143372,
+    "sha256": "98a5e8cc4743452418a090e8e3d2a2d574941a6a300edeebe47533bc486f1895",
+    "channel": "rough",
+    "width": 1024,
+    "height": 1024,
+    "color_space": "linear/non-color",
+    "source": {
+      "asset": "damp_beach_sand",
+      "file": "damp_beach_sand/damp_beach_sand_rough_1k.jpg",
+      "bytes": 572464,
+      "sha256": "8c345e51e3b534d1aab90d233a1adc9e09f2e8ac466f9e231448117c388e3d60",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_beach_sand/damp_beach_sand_rough_1k.jpg",
+      "source_asset": "https://polyhaven.com/a/damp_beach_sand",
+      "license": "CC0 1.0",
+      "official_api_md5": "071a074edf51f2cd9532f5ad9f838896"
+    },
+    "transformation": "1K Lanczos + JPEG quality 86",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "damp_beach_sand/disp.jpg",
+    "bytes": 44425,
+    "sha256": "b896fa4ee6f7f3a768b58e0e353ee01f8b2e08128671efdd16a4ace4b3f37d62",
+    "channel": "disp",
+    "width": 1024,
+    "height": 1024,
+    "color_space": "linear/non-color",
+    "source": {
+      "asset": "damp_beach_sand",
+      "file": "damp_beach_sand/damp_beach_sand_disp_1k.jpg",
+      "bytes": 283075,
+      "sha256": "ac90541c2b0cec8e276362e2ae2d71a1d8749461d1783b659b3502b017761425",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_beach_sand/damp_beach_sand_disp_1k.jpg",
+      "source_asset": "https://polyhaven.com/a/damp_beach_sand",
+      "license": "CC0 1.0",
+      "official_api_md5": "3d588be29daf9a55b39bb2bd6643ac6b"
+    },
+    "transformation": "1K Lanczos + JPEG quality 86",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "rock_01/diff.jpg",
+    "bytes": 403905,
+    "sha256": "5a2e8ce4bc3b1aab678453bc3b27be53997dfe858337526a9640a5ecccdca18c",
+    "channel": "diff",
+    "width": 1024,
+    "height": 1024,
+    "color_space": "sRGB",
+    "source": {
+      "asset": "rock_01",
+      "file": "rock_01/rock_01_diff_2k.jpg",
+      "bytes": 3020379,
+      "sha256": "fe9013368539b5604602e64bfa48bef1a2a4c452fcb6894868fb556d0b14501c",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_01/rock_01_diff_2k.jpg",
+      "source_asset": "https://polyhaven.com/a/rock_01",
+      "license": "CC0 1.0",
+      "official_api_md5": "fd84a894b55e56b17bdfdeec99277f92"
+    },
+    "transformation": "1K Lanczos + JPEG quality 86",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "rock_01/nor_gl.png",
+    "bytes": 1857336,
+    "sha256": "cc64cac54ddd75dc4fafca397cbc6e4508ccf7fc29b59ac82484e43ee40050e9",
+    "channel": "nor_gl",
+    "width": 1024,
+    "height": 1024,
+    "color_space": "linear/non-color",
+    "source": {
+      "asset": "rock_01",
+      "file": "rock_01/rock_01_nor_gl_2k.jpg",
+      "bytes": 2989093,
+      "sha256": "70427a2c81f85c0e1ee4a147e273d028c3d0188bad2583f2509d6df9a3d55b89",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_01/rock_01_nor_gl_2k.jpg",
+      "source_asset": "https://polyhaven.com/a/rock_01",
+      "license": "CC0 1.0",
+      "official_api_md5": "1b75b6018dcaa4a6335b9a9b70352651"
+    },
+    "transformation": "1K Lanczos + normal renormalization and lossless PNG",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "rock_01/rough.jpg",
+    "bytes": 234483,
+    "sha256": "dca4905ad9e368127d2ed10672bc56680994245cf63b26069762f96f0aac36b8",
+    "channel": "rough",
+    "width": 1024,
+    "height": 1024,
+    "color_space": "linear/non-color",
+    "source": {
+      "asset": "rock_01",
+      "file": "rock_01/rock_01_rough_2k.jpg",
+      "bytes": 1772336,
+      "sha256": "fad2e7353b9af032a36d394d33b23154ec7bce3371f9e9436cf318c5f863d64d",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_01/rock_01_rough_2k.jpg",
+      "source_asset": "https://polyhaven.com/a/rock_01",
+      "license": "CC0 1.0",
+      "official_api_md5": "cdaa2b58562517340a9c9d00757cb71d"
+    },
+    "transformation": "1K Lanczos + JPEG quality 86",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "rock_01/disp.jpg",
+    "bytes": 144943,
+    "sha256": "d19d1c3b4c1498940d25db0ff5a6915efb3c462145e9991e27520ed0c15b8ae1",
+    "channel": "disp",
+    "width": 1024,
+    "height": 1024,
+    "color_space": "linear/non-color",
+    "source": {
+      "asset": "rock_01",
+      "file": "rock_01/rock_01_disp_2k.jpg",
+      "bytes": 747303,
+      "sha256": "5e6dadb099cf98fc4e5bc58ac9cfc449e05db76068ce81ef75e893eb2c1b0bdc",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_01/rock_01_disp_2k.jpg",
+      "source_asset": "https://polyhaven.com/a/rock_01",
+      "license": "CC0 1.0",
+      "official_api_md5": "19ca38d27b059ba5a66b05e673c25e20"
+    },
+    "transformation": "1K Lanczos + JPEG quality 86",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "aerial_beach_01/diff.jpg",
+    "bytes": 145694,
+    "sha256": "bf2eb9071aa8a513b14dc49a9b41275e452c61fce9fe6def2c15d31c1c8571a3",
+    "channel": "diff",
+    "width": 1024,
+    "height": 1024,
+    "color_space": "sRGB",
+    "source": {
+      "asset": "aerial_beach_01",
+      "file": "aerial_beach_01/aerial_beach_01_diff_2k.jpg",
+      "bytes": 457152,
+      "sha256": "1803d7e2861b304bea6d2e124dcd4c657fcb93843b84c17bb2db98ce48a87e4e",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_beach_01/aerial_beach_01_diff_2k.jpg",
+      "source_asset": "https://polyhaven.com/a/aerial_beach_01",
+      "license": "CC0 1.0",
+      "official_api_md5": "b06496ad69bc0587e03e9cbcf9a80d76"
+    },
+    "transformation": "1K Lanczos + JPEG quality 86",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "aerial_beach_01/nor_gl.png",
+    "bytes": 1760407,
+    "sha256": "226ecd1254e613c39352ada80011f09e593b4d1be2a6847547b7f1a98c81988a",
+    "channel": "nor_gl",
+    "width": 1024,
+    "height": 1024,
+    "color_space": "linear/non-color",
+    "source": {
+      "asset": "aerial_beach_01",
+      "file": "aerial_beach_01/aerial_beach_01_nor_gl_2k.jpg",
+      "bytes": 863847,
+      "sha256": "0f35185b7225fe2027897bb7e4586c7deb048817524f1ed104fdae7ce80bdc06",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_beach_01/aerial_beach_01_nor_gl_2k.jpg",
+      "source_asset": "https://polyhaven.com/a/aerial_beach_01",
+      "license": "CC0 1.0",
+      "official_api_md5": "fdf59672f1e41cd406c2107f6cea538d"
+    },
+    "transformation": "1K Lanczos + normal renormalization and lossless PNG",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "aerial_beach_01/rough.jpg",
+    "bytes": 168124,
+    "sha256": "81c06985c5e1c13f7d65ed03cf6a334dd56803e30f167d43dd9a7e54eadfe35b",
+    "channel": "rough",
+    "width": 1024,
+    "height": 1024,
+    "color_space": "linear/non-color",
+    "source": {
+      "asset": "aerial_beach_01",
+      "file": "aerial_beach_01/aerial_beach_01_rough_2k.jpg",
+      "bytes": 505596,
+      "sha256": "318b440c109de7411f9e7443f38ae3cf873f34e90afd762c931bae3b23426da2",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_beach_01/aerial_beach_01_rough_2k.jpg",
+      "source_asset": "https://polyhaven.com/a/aerial_beach_01",
+      "license": "CC0 1.0",
+      "official_api_md5": "e372484429ef0b815b5387429d199c6d"
+    },
+    "transformation": "1K Lanczos + JPEG quality 86",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "aerial_beach_01/disp.jpg",
+    "bytes": 181486,
+    "sha256": "d65e11cd1a6fe0ab334d06be079f36dfcd4c757105ff07096455563cb0a5c8df",
+    "channel": "disp",
+    "width": 1024,
+    "height": 1024,
+    "color_space": "linear/non-color",
+    "source": {
+      "asset": "aerial_beach_01",
+      "file": "aerial_beach_01/aerial_beach_01_disp_2k.jpg",
+      "bytes": 514856,
+      "sha256": "73c4795adc4232511b1810995eb6740295ff6d713df5b57573f9413565231f20",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_beach_01/aerial_beach_01_disp_2k.jpg",
+      "source_asset": "https://polyhaven.com/a/aerial_beach_01",
+      "license": "CC0 1.0",
+      "official_api_md5": "da5a3a45f2a0d8450ed0ad65b66d7f02"
+    },
+    "transformation": "1K Lanczos + JPEG quality 86",
+    "license": "CC0-1.0"
+  }
+]

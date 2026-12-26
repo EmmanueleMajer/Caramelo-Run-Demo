@@ -1,0 +1,28 @@
+{
+  "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S23_00_W044_00_DEM/Copernicus_DSM_COG_10_S23_00_W044_00_DEM.tif",
+  "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+  "documentation": "https://copernicus-dem-30m.s3.amazonaws.com/readme.html",
+  "attribution": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "disclaimer": "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.",
+  "source_bytes": 46007904,
+  "source_sha256": "20cdd7d7a074d592e66f4ba43e729a1ccf511b7e99bd8916b44c3fadacdc6679",
+  "crop_rows_inclusive": [
+    3481,
+    3596
+  ],
+  "crop_cols_inclusive": [
+    2628,
+    2837
+  ],
+  "crop_shape": [
+    116,
+    210
+  ],
+  "crop_range_metres": [
+    0.0,
+    716.7799682617188
+  ],
+  "projection": "WGS84",
+  "resampled_for_fictional_scene": true,
+  "crop_sha256": "8088a1ee444a86c134f1363852ee32caa8b66c998f8a16a62841957b4c3bb85d"
+}

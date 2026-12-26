@@ -1,0 +1,8 @@
+/* CR_020: larger tap targets/readability, without masking the running lanes. */
+.wallet span{font-size:.77rem}.map-hint,.map-footer{font-size:.85rem;line-height:1.45}
+.phase-node strong{line-height:1.17}.map-tools button{min-height:48px}
+.shop-item button,.result-buttons button{min-height:48px}
+#progress{font-size:clamp(.85rem,2.7vw,1.05rem)}
+#cameraToggle,#pause{min-height:44px}
+@media(min-width:1000px){.map-shell{max-width:1220px}.phase-node{min-height:114px}.map-heading p{font-size:1rem}}
+@media(max-width:720px){.wallet span{font-size:.72rem}.phase-node{min-height:92px}.phase-node strong{font-size:1.03rem}.map-tools button{min-height:48px}.map-hint,.map-footer{font-size:.81rem}}

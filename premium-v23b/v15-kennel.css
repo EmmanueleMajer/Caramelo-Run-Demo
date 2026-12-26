@@ -1,0 +1,5 @@
+#kennelScreen{position:absolute;inset:0;display:grid;align-items:end;justify-items:center;pointer-events:none;background:linear-gradient(0deg,#101d30e8 0%,#101d3033 45%,transparent 80%);padding:16px;z-index:8}
+#kennelScreen[hidden]{display:none}
+.kennel-card{pointer-events:auto;background:#102e41ed;border:1px solid #fff4;border-radius:22px;padding:14px 22px;max-width:min(550px,94vw);text-align:center;box-shadow:0 12px 40px #0005}
+.kennel-card span{font-size:11px;letter-spacing:1.4px;color:#ffdf8a;font-weight:800}.kennel-card h2{color:#ffdc81;margin:5px 0;font-size:clamp(23px,5vw,36px)}.kennel-card p{font-size:14px;margin:6px 0}.kennel-card button{margin:8px 4px 0;background:#ffcf67;color:#182a36;font-weight:800}.kennel-card button:last-child{background:#e8f4f4}
+#stage:has(#kennelScreen:not([hidden])) > :is(#hud,#progress,.controls,.power-controls,.credits){visibility:hidden}
