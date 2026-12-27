@@ -1,0 +1,22 @@
+import {DIRECTORY_KEY,validateBackup,backupSummary} from './v32-player-profiles.js';
+const RELOAD_KEY='caramelo-player-map-once';
+export function consumePlayerReload(){try{const yes=sessionStorage.getItem(RELOAD_KEY)==='1';if(yes)sessionStorage.removeItem(RELOAD_KEY);return yes;}catch{return false;}}
+function reloadToMap(){try{sessionStorage.setItem(RELOAD_KEY,'1')}catch{}location.reload();}
+export function bindLocalPlayerMenu({directory,canOpen}){
+ const $=id=>document.getElementById(id),panel=$('playerProfiles'),title=$('titleScreen'),input=$('playerInput'),status=$('playerStatus'),list=$('playerList'),close=$('playerClose'),session=$('playerSession'),create=$('playerCreate'),backup=$('playerBackup'),preview=$('playerImportPreview');let temporary=false,busy=false,pending=null;
+ const report=msg=>{status.textContent=msg};
+ const updateLabel=()=>{$('playerName').textContent=directory.current?.name||(temporary?'Sem nome':'Escolher nome');};
+ const mayPlay=()=>!!directory.current||temporary;
+ function refresh(){list.replaceChildren();let players=[];try{players=directory.list()}catch{}for(const p of players){const b=document.createElement('button');b.type='button';b.className='player-choice';b.textContent=p.name+(p.id===directory.current?.id?' • atual':'');b.disabled=p.id===directory.current?.id||busy;b.onclick=()=>operation(()=>directory.select(p.id));list.append(b)}$('playerLegacyNote').hidden=players.length>0;backup.hidden=!directory.current;create.hidden=!directory.mayCreate;session.hidden=(!directory.problem&&directory.mayCreate&&!temporary)||!!directory.current;close.hidden=!mayPlay();}
+ function open(){if(!canOpen()||busy)return;title.inert=true;panel.hidden=false;pending=null;preview.hidden=true;report(directory.problem||'');refresh();if(directory.problem)session.hidden=false;input.focus({preventScroll:true});}
+ function hide(){if(!mayPlay()||busy)return;panel.hidden=true;title.inert=false;$('playerPick').focus({preventScroll:true});}
+ function ensure(){if(!mayPlay())open();}
+ async function operation(fn){if(busy||panel.hidden||!canOpen())return;busy=true;report('Salvando…');$('playerCreateButton').disabled=true;$('playerRestore').disabled=true;refresh();try{await fn();reloadToMap();}catch(e){busy=false;report(e?.message||'Não foi possível salvar.');$('playerCreateButton').disabled=false;$('playerRestore').disabled=false;refresh();if(!directory.current)session.hidden=false;}}
+ $('playerPick').onclick=open;close.onclick=hide;session.onclick=()=>{if(busy||directory.current)return;temporary=true;updateLabel();hide();};
+ create.onsubmit=e=>{e.preventDefault();operation(()=>directory.create(input.value));};
+ $('playerExport').onclick=()=>{try{const data=directory.exportCurrent(),file=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(file),a=document.createElement('a');a.href=url;a.download='caramelo-progresso.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);report('Backup exportado. Guarde o arquivo para restaurar mais tarde.');}catch(e){report(e?.message||'Falha ao exportar.');}};
+ $('playerImport').onchange=async e=>{pending=null;preview.hidden=true;const file=e.target.files?.[0];e.target.value='';if(!file)return;try{if(file.size>65536)throw Error('Backup demasiado grande.');pending=validateBackup(await file.text());const s=backupSummary(pending);$('playerImportSummary').textContent=`Backup de ${s.name} · ${s.completed}/10 fases concluídas · ${s.coins} moedas. Confira antes de restaurar.`;$('playerImportName').value=s.name;preview.hidden=false;report('');}catch(e){report(e?.message||'Arquivo de backup inválido.');}};
+ $('playerRestore').onclick=()=>{if(!pending)return;const data=pending;operation(()=>directory.restore($('playerImportName').value,data));};$('playerImportCancel').onclick=()=>{pending=null;preview.hidden=true;report('Restauração cancelada. Nenhum dado foi alterado.');};
+ window.addEventListener('keydown',e=>{if(panel.hidden)return;if(e.key==='Escape'){e.preventDefault();hide();}if(e.key==='Tab'){const choices=[...panel.querySelectorAll('button:not([disabled]),input:not([disabled])')].filter(el=>el.getClientRects().length);if(!choices.length)return;const first=choices[0],last=choices.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
+ updateLabel();return {mayPlay,ensure,directoryChanged:key=>{if(key===DIRECTORY_KEY&&!panel.hidden&&!busy)refresh()}};
+}

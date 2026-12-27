@@ -1,0 +1,47 @@
+// Local profile directory. This is not authentication; names are local only.
+export const DIRECTORY_KEY='caramelo-run-player-directory-v1';
+const PREFIX='caramelo-run-player-v1:';
+export const SAVE_KEYS=Object.freeze(['caramelo-run-v18-profile','caramelo-run-v21-accessories','caramelo-run-v22-customization','caramelo-v14-dog-profile','caramelo-v18-camera','caramelo-v18-tier','caramelo-v21-opening-seen']);
+const MAX=64*1024,MAX_PLAYERS=64,STAGES=['colonial','praca','lapa','parque','orla','ipanema','leblon','subida','becos','vila'];
+const plain=x=>x!==null&&typeof x==='object'&&!Array.isArray(x)&&Object.getPrototypeOf(x)===Object.prototype;
+const own=(x,k)=>Object.hasOwn(x,k);
+const validKeys=(x,allowed,required=[])=>plain(x)&&Object.keys(x).every(k=>allowed.includes(k))&&required.every(k=>own(x,k));
+const scalar=s=>typeof s==='string'&&s.length>0&&s.length<=100&&!/[\x00-\x1f\x7f]/.test(s);
+const integer=n=>Number.isSafeInteger(n)&&n>=0&&n<=1e9;
+const strings=x=>Array.isArray(x)&&x.length<=256&&x.every(scalar);
+const idPattern=/^[a-z0-9-]{8,64}$/;
+export function normalizedName(input){if(typeof input!=='string')throw Error('Informe um nome.');const name=input.normalize('NFKC').trim().replace(/ +/g,' ');if(!name||[...name].length>32||!/^[\p{L}\p{N}]/u.test(name)||!/^[\p{L}\p{M}\p{N} ._'’\-]+$/u.test(name))throw Error('Use 1 a 32 caracteres: letras, números, espaços, ponto, apóstrofo ou hífen.');return {name,canonical:name.toLocaleLowerCase('pt-BR').normalize('NFKC')}}
+const blank=()=>({version:1,players:[],active:null});
+function decodeDirectory(raw){if(raw===null)return blank();if(typeof raw!=='string'||raw.length>MAX)throw Error('Diretório local inválido. Nenhuma gravação feita.');const x=JSON.parse(raw);if(!validKeys(x,['version','players','active'],['version','players','active'])||x.version!==1||!Array.isArray(x.players)||x.players.length<1||x.players.length>MAX_PLAYERS)throw Error('Diretório local inválido.');const ids=new Set(),names=new Set();let legacy=0;for(const p of x.players){if(!validKeys(p,['id','name','canonical','legacy'],['id','name','canonical','legacy'])||typeof p.id!=='string'||!idPattern.test(p.id)||typeof p.legacy!=='boolean')throw Error('Perfil inválido.');const n=normalizedName(p.name);if(n.name!==p.name||n.canonical!==p.canonical||ids.has(p.id)||names.has(p.canonical))throw Error('Perfil duplicado ou inválido.');ids.add(p.id);names.add(p.canonical);if(p.legacy)legacy++;}if(legacy!==1||!ids.has(x.active))throw Error('Diretório local inválido.');return x;}
+const scopedKey=(p,key)=>!p||p.legacy?key:PREFIX+p.id+':'+key;
+const assertSaveKey=key=>{if(!SAVE_KEYS.includes(key))throw Error('Chave de jogo inválida.');};
+function validateRaw(key,raw){assertSaveKey(key);if(typeof raw!=='string'||raw.length>MAX)throw Error('Progresso inválido.');if(key==='caramelo-v14-dog-profile'){if(!['caramelo','pipoca','golden','dachshund','doberman','shiba','chihuahua','greyhound','staffordshire','chow','poodle'].includes(raw))throw Error('Raça inválida.');return;}
+ if(key==='caramelo-v18-camera'){if(!['chase','classic','first'].includes(raw))throw Error('Câmera inválida.');return;}
+ if(key==='caramelo-v18-tier'){if(!['auto','cinematic','balanced','light'].includes(raw))throw Error('Qualidade inválida.');return;}
+ if(key==='caramelo-v21-opening-seen'){if(raw!=='1')throw Error('Abertura inválida.');return;}
+ const o=JSON.parse(raw);if(!plain(o)||o.version!==1)throw Error('Versão de progresso inválida.');
+ if(key===SAVE_KEYS[0]){const fields=['version','coins','totalPoints','completed','best','owned','breedCoats','equipped','claimed'];if(!validKeys(o,fields,['version','coins','totalPoints','completed','best','owned','equipped','claimed'])||!integer(o.coins)||!integer(o.totalPoints)||!Array.isArray(o.completed)||o.completed.length>10||!o.completed.every((v,i)=>v===STAGES[i])||!validKeys(o.best,STAGES)||!Object.values(o.best).every(integer)||!strings(o.owned)||!strings(o.claimed)||!validKeys(o.equipped,['skin','tag'],['skin','tag'])||!Object.values(o.equipped).every(scalar)||own(o,'breedCoats')&&(!validKeys(o.breedCoats,['dachshund','golden','shiba','chihuahua','greyhound','staffordshire','chow','poodle'])||!Object.values(o.breedCoats).every(scalar)))throw Error('Fases, moedas ou equipamento inválidos.');}
+ else if(key===SAVE_KEYS[1]){if(!validKeys(o,['version','owned','equipped'],['version','owned','equipped'])||!strings(o.owned)||!scalar(o.equipped))throw Error('Acessórios inválidos.');}
+ else if(key===SAVE_KEYS[2]){if(!validKeys(o,['version','breed','pipocaVariant','carameloSkin','ownedBreeds','slots'],['version','breed','ownedBreeds','slots'])||!(o.breed===null||scalar(o.breed))||own(o,'pipocaVariant')&&!['legacy','r3','r4c'].includes(o.pipocaVariant)||own(o,'carameloSkin')&&!scalar(o.carameloSkin)||!strings(o.ownedBreeds)||!validKeys(o.slots,['collar','medal','accessory'],['collar','medal','accessory'])||!Object.values(o.slots).every(x=>x===null||scalar(x)))throw Error('Garagem inválida.');}
+}
+export function validateBackup(input){if(typeof input!=='string'||new TextEncoder().encode(input).length>MAX)throw Error('Backup demasiado grande ou inválido.');const b=JSON.parse(input);if(!validKeys(b,['format','version','name','data'],['format','version','name','data'])||b.format!=='CarameloRunPlayerBackup'||b.version!==1||!validKeys(b.data,SAVE_KEYS))throw Error('Formato de backup incompatível.');const n=normalizedName(b.name);for(const [k,v] of Object.entries(b.data))validateRaw(k,v);return {format:b.format,version:1,name:n.name,data:Object.fromEntries(Object.entries(b.data))};}
+export function backupSummary(b){const p=b.data[SAVE_KEYS[0]]?JSON.parse(b.data[SAVE_KEYS[0]]):null;return {name:b.name,completed:p?.completed.length||0,coins:p?.coins||0};}
+function beginLock(fn){const locks=globalThis.navigator?.locks;return locks?.request?locks.request(DIRECTORY_KEY,fn):Promise.resolve().then(fn);}
+export function createLocalPlayerDirectory(storage,{idFactory=()=>globalThis.crypto.randomUUID(),lock=beginLock}={}){
+ const load=()=>{if(!storage)throw Error('Armazenamento local indisponível.');return decodeDirectory(storage.getItem(DIRECTORY_KEY));};
+ let initial,problem=null;try{initial=load()}catch(e){initial=blank();problem='Não foi possível ler os perfis locais. Os dados existentes não foram alterados.';}
+ const current=initial.players.find(p=>p.id===initial.active)||null;
+ const checkCurrent=()=>{const d=load();if(!current){if(d.players.length)throw Error('Perfil mudou em outra aba. Recarregue o jogo.');return;}const p=d.players.find(p=>p.id===current.id);if(!p||p.legacy!==current.legacy||p.canonical!==current.canonical)throw Error('Perfil mudou em outra aba. Recarregue o jogo.');};
+ // Keep this tab attached to its original profile even when another tab selects another name.
+ const view=!storage||problem?null:Object.freeze({getItem(key){assertSaveKey(key);checkCurrent();return storage.getItem(scopedKey(current,key));},setItem(key,value){assertSaveKey(key);checkCurrent();storage.setItem(scopedKey(current,key),String(value));},removeItem(key){assertSaveKey(key);checkCurrent();storage.removeItem(scopedKey(current,key));}});
+ function commit(state){const raw=JSON.stringify(state);decodeDirectory(raw);storage.setItem(DIRECTORY_KEY,raw);if(storage.getItem(DIRECTORY_KEY)!==raw)throw Error('Perfil alterado em outra aba. Tente novamente.');}
+ function select(id){return lock(()=>{const state=load();const p=state.players.find(x=>x.id===id);if(!p)throw Error('Jogador não encontrado.');commit({...state,active:p.id});return p;});}
+ function add(input,backup=null){return lock(()=>{const state=load(),n=normalizedName(input);if(state.players.some(p=>p.canonical===n.canonical))throw Error('Esse nome já existe. Escolha o jogador salvo ou use outro nome.');if(state.players.length>=MAX_PLAYERS)throw Error('Limite de 64 jogadores neste navegador.');if(backup&&!state.players.length)throw Error('Crie primeiro o perfil local para preservar qualquer progresso antigo.');const id=idFactory();if(typeof id!=='string'||!idPattern.test(id)||state.players.some(x=>x.id===id))throw Error('Identificador indisponível. Tente novamente.');const p={id,...n,legacy:state.players.length===0};const imported=backup?validateBackup(JSON.stringify(backup)):null;const written=[];try{if(imported){for(const [key,value] of Object.entries(imported.data)){const dest=scopedKey(p,key);if(storage.getItem(dest)!==null)throw Error('Não é possível gravar sobre progresso existente.');storage.setItem(dest,value);written.push(dest);}}
+  commit({version:1,players:[...state.players,p],active:p.id});return p;
+ }catch(e){ // In case of conflict, never erase a profile that was committed by this or another tab.
+  let committed=true;try{committed=load().players.some(x=>x.id===p.id);}catch{}if(!committed){for(const key of written){try{storage.removeItem(key)}catch{}}}throw e;}
+ });}
+ function exportCurrent(){if(!current||!view)throw Error('Selecione um jogador salvo.');const data={};for(const key of SAVE_KEYS){const value=view.getItem(key);if(value!==null)data[key]=value;}return validateBackup(JSON.stringify({format:'CarameloRunPlayerBackup',version:1,name:current.name,data}));}
+ function ownsStorageKey(key){return typeof key==='string'&&SAVE_KEYS.some(k=>scopedKey(current,k)===key);}
+ return {current,problem,view,mayCreate:!problem&&!!storage,list(){return load().players.map(p=>({...p}))},create:input=>add(input),select,restore:(input,backup)=>add(input,backup),exportCurrent,ownsStorageKey};
+}
