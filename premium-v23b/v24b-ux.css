@@ -1,0 +1,62 @@
+/* CR024b bounded layout/accessibility fixes. No change to cinema assets. */
+#lossScreen { align-items:safe center; }
+#lossScreen .loss-card {
+ max-height:calc(100dvh - max(12px,env(safe-area-inset-top)) - max(12px,env(safe-area-inset-bottom)));
+ padding:clamp(16px,2.5vw,30px);
+ scroll-padding-block:12px;
+}
+#lossTitle { line-height:1.08;overflow-wrap:anywhere;white-space:normal; }
+#lossScreen .loss-card:focus-visible { outline:2px solid #79ecdf;outline-offset:-3px; }
+@media (min-width:721px) and (max-height:820px) {
+ #lossTitle { font-size:clamp(1.9rem,4.2vw,3rem);margin-block:8px; }
+ #lossScreen #lossVideo,#lossScreen .result-poster { max-height:34dvh;margin:8px auto; }
+ #lossScreen .result-card p { margin:6px auto; }
+ #lossScreen .result-buttons { margin-top:10px; }
+}
+#lossCinemaReplay,#rescueCinemaReplay,.slot-cell button { min-height:44px;min-width:44px; }
+#shopPreview { scroll-margin-block-start:12px; }
+#previewState { color:#e4f2f6;font-weight:650;line-height:1.4; }
+#equipmentHeading { margin-block:14px 0;color:#d9f5ef;font-size:1.1rem; }
+.shop-v22 .shop-item[data-preview=true] { border-color:#82b5c3; }
+.shop-v22 .shop-item[data-equipped=true] { border-color:#83dfbd; }
+.shop-v22 .cosmetic-preview[aria-pressed=true] { color:#102d40;background:#9bd8e1; }
+.shop-v22 .shop-item h4 { overflow-wrap:anywhere;color:#fff4d7; }
+.shop-v22 #shopStatus { bottom:0; padding-bottom:max(12px,env(safe-area-inset-bottom)); }
+@media (max-width:600px) {
+ .slot-cell { min-width:0;flex-wrap:wrap; }
+ .slot-cell button { max-width:100%; }
+ #hud .chip:last-child { min-width:92px; }
+ #pause,#cameraToggle { min-width:44px;min-height:44px; }
+ #lossTitle { font-size:clamp(1.65rem,6.6vw,2.55rem); }
+ #lossScreen #lossVideo,#lossScreen .result-poster { max-height:33dvh; }
+ #lossScreen .result-buttons { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:370px) { #lossScreen .result-buttons { grid-template-columns:1fr; } }
+
+/* V25b: contain touch/overscroll during running only, not maps or shop. */
+#stage:not([inert]):has(#overlay[hidden]) #view{touch-action:none;overscroll-behavior:contain}
+@media(max-width:600px){#phaseToast{white-space:normal;max-width:90vw;text-align:center}}
+/* V25b: thin top status strip, preserving live values and assistive labels. */
+#hud{gap:6px;align-items:flex-start}
+#hud .chip{padding:5px 9px;border-radius:11px;background:#102e41c9;box-shadow:none;font-size:.73rem;line-height:1.15}
+#hud .chip b{font-size:clamp(.95rem,2.4vw,1.22rem);line-height:1.12;margin-top:3px}
+#progress{top:calc(max(12px,env(safe-area-inset-top)) + 57px);right:max(12px,env(safe-area-inset-right));max-width:none;display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;padding:5px 8px;border-radius:10px;background:#102e41c7;border-color:#fff3;box-shadow:none;font-size:.73rem;line-height:1.2;text-shadow:0 1px 3px #000b}
+#progress strong{font-size:.77rem;line-height:1.2}
+#progress progress{flex:0 1 74px;min-width:40px;height:5px}
+#energyRow{display:inline-flex;gap:4px;white-space:nowrap}
+#progress small{min-height:0;font-size:.72rem;line-height:1.2}
+#playerAccessoryHud{font-size:.72rem}
+#phaseToast{top:calc(max(12px,env(safe-area-inset-top)) + 128px);padding:7px 12px;box-shadow:none;background:#15384ce9}
+@media(min-width:1000px){#progress{font-size:.76rem;gap:5px 11px}#progress small{font-size:.75rem}}
+@media(max-width:600px){
+ #hud{gap:4px}#hud .chip{padding:5px 6px;font-size:.69rem}
+ #hud .chip:last-child{padding:3px;gap:2px;max-width:116px;min-width:0}
+ #progress{gap:3px 6px;font-size:.67rem;padding:5px 6px;align-content:flex-start}
+ #progress strong{font-size:.72rem;flex:0 1 auto}
+ #progress progress{flex:0 1 55px;min-width:36px}
+ #progress small,#playerAccessoryHud{font-size:.67rem}
+ #phaseToast{top:calc(max(12px,env(safe-area-inset-top)) + 157px);font-size:.75rem}
+}
+
+/* Technical credits/render diagnostics stay out of gameplay by default. Credits are retained on the dedicated page. */
+#stage .credits{display:none!important}body.dev-mode #stage .credits{display:block!important}

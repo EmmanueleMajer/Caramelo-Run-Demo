@@ -1,0 +1,32 @@
+/* Extra presentation is scoped to the final successful run only. */
+#finalCelebration[hidden]{display:none!important}
+#victoryScreen.is-final-victory .win-card{position:relative;isolation:isolate;border-color:#ffc66d;background:radial-gradient(ellipse at 50% 8%,#264b55 0%,#18313d 58%,#102b3a 100%);box-shadow:0 12px 48px #04171a90,0 0 42px #f4ba4e30}
+#victoryScreen.is-final-victory .celebrate{display:none}
+#victoryScreen.is-final-victory h2{font-size:clamp(28px,6.6vw,54px);line-height:1.04;letter-spacing:-.03em;padding-inline:5px;text-shadow:0 2px #87591c,0 3px 15px #f7c76855;color:#ffe4a0}
+#victoryScreen.is-final-victory #victoryHeading{font-size:clamp(14px,3vw,20px);letter-spacing:.075em;color:#d4fcf0;font-weight:850;margin:.5rem 0}
+#finalCelebration{position:relative;min-height:108px;display:grid;place-items:center;overflow:hidden;padding:0 4px;pointer-events:none;isolation:isolate}
+.final-celebration-badge{width:clamp(106px,25vw,148px);height:auto;position:relative;z-index:2;filter:drop-shadow(0 6px 12px #020f1980);margin:3px 0}
+.final-burst{width:clamp(68px,18vw,116px);position:absolute;z-index:0;opacity:.8;transform-origin:center;top:6px;overflow:visible}
+.final-burst.a{left:7%;color:#ffd269}.final-burst.b{right:7%;color:#64d5c1;top:15px;transform:rotate(21deg)}
+.final-burst line{stroke:currentColor;stroke-width:3;stroke-linecap:round}.final-burst circle{fill:currentColor}
+#finalConfetti{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none}
+.final-confetti-piece{position:absolute;left:var(--x);top:var(--y);width:6px;height:12px;border-radius:2px;background:var(--tone);transform:rotate(var(--rot));opacity:.85}
+.final-confetti-piece:nth-child(3n){width:8px;height:8px;border-radius:50%}
+#finalCelebration[data-motion=animated] .final-confetti-piece{animation:cr25-confetti-settle 2.8s var(--delay) ease-out both}
+#finalCelebration[data-motion=animated] .final-burst{animation:cr25-burst-reveal 1.8s ease-out both}
+#finalCelebration[data-motion=animated] .final-burst.b{animation-delay:.21s}
+#finalCelebration[data-motion=animated] .final-celebration-badge{animation:cr25-medal-arrive .7s ease-out both}
+@keyframes cr25-confetti-settle{0%{opacity:0;transform:translate(0,-95px) rotate(0)}22%{opacity:.9}100%{opacity:.82;transform:translate(var(--drift),0) rotate(var(--rot))}}
+@keyframes cr25-burst-reveal{0%{opacity:.15;scale:.35}34%{opacity:.92;scale:1.08}100%{opacity:.8;scale:1}}
+@keyframes cr25-medal-arrive{0%{opacity:.35;transform:translateY(12px) scale(.9)}100%{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#finalCelebration *,#finalCelebration[data-motion=animated] *{animation:none!important;transition:none!important}}
+@media(max-height:500px) and (orientation:landscape){#finalCelebration{min-height:66px}.final-celebration-badge{width:78px}.final-burst{width:55px}#victoryScreen.is-final-victory h2{font-size:30px}}
+
+#finalVictoryCinema[hidden]{display:none!important}
+#finalVictoryCinema{margin:.65rem auto;max-width:min(100%,520px)}
+#finalVictoryCinema video,#finalVictoryCinema .result-poster{display:block;max-width:100%;width:100%;height:auto;max-height:34vh;object-fit:contain;aspect-ratio:16/9;border-radius:12px;background:#102b3a}
+#finalVictoryCinema video[hidden],#finalVictoryCinema .result-poster[hidden]{display:none!important}
+#finalVictoryCinema .result-cinema-status{font-size:.83rem;margin:.25rem auto}
+@media(max-height:700px){#victoryScreen.is-final-victory #finalCelebration{min-height:82px}.is-final-victory .final-celebration-badge{width:90px}}
+
+#finalVictoryPlay,#finalVictorySkip{min-height:44px;min-width:44px;margin:3px}

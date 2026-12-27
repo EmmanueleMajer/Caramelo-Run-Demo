@@ -1,5 +1,5 @@
 {
-  "version": "V22 Golden piloto 3D — mídia V21b compartilhada byte-idêntica",
+  "version": "V31 private candidate",
   "v18_clips": [
     {
       "stage": "praca",
@@ -202,5 +202,164 @@
   },
   "source": "Blender, animações originais do projeto, vídeos sem áudio",
   "notes": "QA de render, hash e reprodução; V1 pública não homologada",
-  "asset_base": "../premium-v21b/assets/cinema/v18/"
+  "asset_base": "../premium-v21b/assets/cinema/v18/",
+  "v25b_additions": [
+    {
+      "stage": "subida",
+      "src": "assets/cinema/loss-subida-group.mp4",
+      "poster": "assets/cinema/loss-subida-group.jpg",
+      "sha256": "cbc6099945cd75198c666f2a40aee45dbacdc045e9a6d9b482ced2fa871a081a",
+      "poster_sha256": "71463750e345c5b15e358452727db3f820b1c6850cc659fc14217ce5bde8cec5",
+      "duration": 5,
+      "frames": 80
+    }
+  ],
+  "v26_additions": [
+    {
+      "stage": "vila",
+      "src": "assets/cinema/loss-vila-polished-r4.mp4",
+      "poster": "assets/cinema/loss-vila-polished-r4.jpg",
+      "sha256": "552554c5a5008c715dee2fc9ea26cc2c729cddc395d8927c5a0575ee444d750e",
+      "poster_sha256": "3c61e13360a713a245191f3aa0c0d0673ece7d4d86f9d398f8f2f1379d45e6cd",
+      "duration": 5,
+      "frames": 80,
+      "audio": false
+    },
+    {
+      "stage": "rescue",
+      "src": "assets/cinema/rescue-bone-hearts.mp4",
+      "poster": "assets/cinema/rescue-bone-hearts.jpg",
+      "sha256": "ae0a2b16ff659194cfef540afd23f8d1dcbcabfcb9485d2ec99eed2e3a3b22b2",
+      "poster_sha256": "5d16f1a993f57dbff0b888213abf85af11f434bad8709c584d3fcbc9dc667c6a",
+      "duration": 3,
+      "frames": 48,
+      "audio": false
+    },
+    {
+      "stage": "vila-success",
+      "src": "assets/cinema/victory-beach-r2.mp4",
+      "poster": "assets/cinema/victory-beach-r2.jpg",
+      "sha256": "4f88d2f363bd685e8a4475aeaa4cf74e5daa1adbca81c035c66a18d1432fc7ee",
+      "poster_sha256": "3641647d47d5aa2adf41e8f90ffc0bba9e7e91762d86e7011c7f87e55cd11928",
+      "duration": 6,
+      "frames": 72,
+      "audio": false
+    }
+  ],
+  "v27_additions": [
+    {
+      "stage": "leblon",
+      "outcome": "surfer",
+      "src": "assets/cinema/loss-leblon-surf.mp4",
+      "poster": "assets/cinema/loss-leblon-surf.jpg",
+      "duration": 5,
+      "width": 720,
+      "height": 406,
+      "frames": 80,
+      "fps": "16/1",
+      "bytes": 326279,
+      "sha256": "aa86edcc340d53cf3dfce1909c1d74882ed4cc3ab6c9b6c2263a215692a52957",
+      "poster_sha256": "bb77ffcf25875246f4ccfd744b6b099130635706d0170118f72f92156605ab3a",
+      "revision": "CR027-Design-Leblon-R4",
+      "audio": false
+    },
+    {
+      "id": "orla-collar",
+      "src": "assets/cinema/orla-collar.mp4",
+      "poster": "assets/cinema/orla-collar.jpg",
+      "duration": 4.0,
+      "width": 960,
+      "height": 540,
+      "frames": 64,
+      "fps": "16/1",
+      "bytes": 1726612,
+      "sha256": "7c15b0e9f00f367a28da7a52b98ac402c76aff7684c4d78b3945dc1cb7d8d1cd",
+      "poster_sha256": "760ccc6223da9f925d68989f29823159974a463e4305cfd5d849454c2518a0a0",
+      "revision": "new independent Blender E3 scene, not approved for deployment"
+    },
+    {
+      "id": "orla-nocollar",
+      "src": "assets/cinema/orla-nocollar.mp4",
+      "poster": "assets/cinema/orla-nocollar.jpg",
+      "duration": 4.0,
+      "width": 960,
+      "height": 540,
+      "frames": 64,
+      "fps": "16/1",
+      "bytes": 1719173,
+      "sha256": "930349b6401fe33852e8eb60b6b1bd2f043cd58dfb24f562e9d55e2c50527a1f",
+      "poster_sha256": "ac8f644488c18af805ddc66ce15bfe6f31e60ad54d9e97a1d0be90c64f09eed4",
+      "revision": "new independent Blender E3 scene, not approved for deployment"
+    },
+    {
+      "id": "ipanema-caught",
+      "src": "assets/cinema/ipanema-caught.mp4",
+      "poster": "assets/cinema/ipanema-caught.jpg",
+      "duration": 4.0,
+      "width": 960,
+      "height": 540,
+      "frames": 64,
+      "fps": "16/1",
+      "bytes": 580955,
+      "sha256": "d00bcf3af64068b8ded5f54adfe02dc7ed188f6dc6c96fa8c3ba5592e58eb404",
+      "poster_sha256": "cd216c31d27f8b98722fb0218aa56ef2fc019f26b4885d156bc791946f862b5d",
+      "revision": "new independent Blender E3 scene, not approved for deployment"
+    },
+    {
+      "id": "ipanema-rescue",
+      "src": "assets/cinema/ipanema-rescue.mp4",
+      "poster": "assets/cinema/ipanema-rescue.jpg",
+      "duration": 4.0,
+      "width": 960,
+      "height": 540,
+      "frames": 64,
+      "fps": "16/1",
+      "bytes": 571456,
+      "sha256": "72875157bb2a04015e884020948f6e9ba3caa08a2aed4929d1b60da35e8c38d1",
+      "poster_sha256": "ecbee8d882f781398271b5bb13f8e5120b646abf8118c69b0b6cbaea44d70c0f",
+      "revision": "new independent Blender E3 scene, not approved for deployment"
+    },
+    {
+      "stage": "colonial",
+      "outcome": "police-follow",
+      "src": "assets/cinema/police-carry.mp4",
+      "poster": "assets/cinema/police-carry.jpg",
+      "duration": 5,
+      "frames": 80,
+      "sha256": "71245293a028d4e14bb3a126acae93389a1807083863f106eb73519dc3df7000",
+      "poster_sha256": "bcf1821a72553a62cebea9e2998411aaa8f111b66efe69cb3520f703a6540e9d",
+      "audio": false,
+      "candidate": true
+    }
+  ],
+  "v31_colonial_endings": [
+    {
+      "stage": "colonial",
+      "outcome": "police_loss",
+      "src": "assets/cinema/loss-colonial-viatura.mp4",
+      "poster": "assets/cinema/loss-colonial-viatura.jpg",
+      "sha256": "2724f8feadf3f139bbe01a30cb0bb71a7455c279a134ae0e16eeb62ee2ebb8dd",
+      "poster_sha256": "532ebee92b6dc143f1f779b74e57ed3f964e6593d34a33ad771f0117c137bf8d",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "pix_fmt": "yuv420p",
+      "duration": "7.062500",
+      "nb_frames": "113"
+    },
+    {
+      "stage": "colonial",
+      "outcome": "victory",
+      "src": "assets/cinema/victory-colonial-bread.mp4",
+      "poster": "assets/cinema/victory-colonial-bread.jpg",
+      "sha256": "9cccd0ee5551bfd46a8ca6fbcec226fdc8930cf0464f3f7aceecc58b930ae1f5",
+      "poster_sha256": "51f32a31f9266554f8ad8a97516f6842f37ecbbdbf1a9c88d00d3f7586ebe299",
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "pix_fmt": "yuv420p",
+      "duration": "6.000000",
+      "nb_frames": "96"
+    }
+  ]
 }

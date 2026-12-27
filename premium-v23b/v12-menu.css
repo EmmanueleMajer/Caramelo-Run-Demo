@@ -1,7 +1,7 @@
 :root{--menu-gold:#ffd16b;--menu-cream:#fff4d8}
 #openingScreen,#titleScreen{position:fixed;z-index:40;inset:0;display:grid;place-items:center;background:#101f2a;color:#fff;overflow:hidden;isolation:isolate}
 #openingScreen[hidden],#titleScreen[hidden]{display:none!important}
-#openingScreen::before,#titleScreen::before{content:"";position:absolute;inset:-2%;z-index:-3;background:url("../cidade-v3.png") center 39%/cover no-repeat}
+#openingScreen::before,#titleScreen::before{content:"";position:absolute;inset:-2%;z-index:-3;background:url("assets/cidade-v3-lossless.webp") center 39%/cover no-repeat}
 #openingScreen::after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,#0a1b29ca,#10242ae0)}
 #titleScreen::after{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 48%,#0b2434b5 0,#1e243d77 43%,#06182318 72%),linear-gradient(180deg,#15324a48 0%,#08202aa8 100%)}
 #openingScreen .opening-content{width:min(95vw,940px);text-align:center;padding:clamp(12px,3vw,28px);display:grid;justify-items:center;gap:12px}

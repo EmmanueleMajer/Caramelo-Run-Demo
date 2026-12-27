@@ -1,0 +1,6 @@
+## Final feliz · praia do Rio (CR025)
+Sequência original renderizada em Blender, sem música ou faixa de terceiros. Caramelo: Grab3D Chocolate Labrador Retriever rigged, CC0 1.0, https://grab3d.com/models/animals/labrador-retriever/ (pelagem original Caramelo do projeto e animação wag-tail). Pipoca R3: Model created with Meshy, CC BY 4.0, https://www.meshy.ai/ e https://creativecommons.org/licenses/by/4.0/; rig, materiais e animação adaptados conforme ficha `assets/breeds/pipoca-r3-manifest.json`. Cenário E3a existente: palmeiras Coconut Palm e Royal Palm por Vinish.dev, CC BY 4.0; texturas Poly Haven CC0 e horizonte Copernicus GLO-30, com atribuição e disclaimer completos em `../premium-v17b/licenses/Rio-DEM-Attribution.json` e `../premium-v17b/licenses/CREDITOS-ORLA-E3-GLB.md`. Óculos, coreografia, iluminação, coração e câmera: criações originais para esta cena.
+
+Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.

@@ -1,4 +1,4 @@
-# Caramelo Run — Demo pública V23b
+# Caramelo Run — Demo pública V32
 
 Demo jogável de avaliação para navegador. Abra `./premium-v23b/` ou use GitHub Pages quando disponível.
 

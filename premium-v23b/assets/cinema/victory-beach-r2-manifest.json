@@ -1,0 +1,31 @@
+{
+  "stage": "vila",
+  "role": "final-success-only",
+  "src": "assets/cinema/victory-beach-r2.mp4",
+  "poster": "assets/cinema/victory-beach-r2.jpg",
+  "duration": 6.0,
+  "width": 640,
+  "height": 360,
+  "frames": 72,
+  "distinct_source_frames": 72,
+  "fps": "12/1",
+  "codec": "h264",
+  "audio": false,
+  "bytes": 2409534,
+  "sha256": "4f88d2f363bd685e8a4475aeaa4cf74e5daa1adbca81c035c66a18d1432fc7ee",
+  "poster_sha256": "3641647d47d5aa2adf41e8f90ffc0bba9e7e91762d86e7011c7f87e55cd11928",
+  "source_blend_sha256": "5507f27a039345978ea7100f153d6932afa07326271c8219b48bf35f4682f1a2",
+  "revision": "CR025 Beach Victory R2; original project animation",
+  "credits": "assets/cinema/victory-beach-r2-credits.md",
+  "contact_floor_m": {
+    "caramelo": [
+      0.011827223002910614,
+      0.012040399014949799
+    ],
+    "pipoca": [
+      0.011998983100056648,
+      0.012000920251011848
+    ]
+  },
+  "runtime": "Successful phase 10 only. Checked cinema setting required. Reduced motion displays poster and offers manual play; existing rescue and loss films unchanged. Synthetic controller validation, actual browser pending."
+}

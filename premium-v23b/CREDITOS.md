@@ -138,3 +138,48 @@ Acessórios cosméticos, marcadores de recompensa, fontes/ornamentos e código d
 - Adaptation: texture material roughness adjusted, mirror baked, selected mesh and rig exported as self-contained GLB with five source animations baked, model orientation and game choreography adapted.
 - Attribution must accompany all distributions containing this derivative.
 - Use as ambient cosmetic only; no collision or score, no network fetch at runtime.
+
+
+## CR024 — Dachshund (piloto privado, candidato)
+
+Fonte: [Grab3D Dachshund](https://grab3d.com/models/animals/dachshund/), licença [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). O fornecedor declara geração assistida por IA (Meshy), posterior tratamento em Blender. Adaptações: redução de 300.000 para 53.999 triângulos, pesagem e correção da altura do rig; cinco animações originais. [Ficha técnica](assets/breeds/DACHSHUND-CREDITS.md). Acessórios e pão ainda não ajustados a esta raça. Validação física no Chrome/iPhone pendente.
+
+## V24 — cenário recuperado e corredor de Copacabana
+Fachadas V9 originais do projeto, combinadas com aglomerados V11 e terreno contínuo. Corredor genérico derivado de civil.glb Grab3D CC0 com capuz e roupas originais; sem pessoa real, sem armas, sem colisão. Novo filme Ipanema original Blender, com areia CC0 e palmeiras Vinish CC BY 4.0, créditos anteriores preservados.
+
+## CR025 — Pipoca realista (piloto opcional)
+
+Model created with [Meshy](https://www.meshy.ai/) – [CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/). Referência original genérica criada pelo projeto (PNG, SHA-256 bbff9eb2720434f3c67000545cc0c0de0559c51d633b4fda8a0baa519150a8ae), geração Meshy 6 Lite e textura PBR. Modificado em Blender: escala, soldagem de UV, rig original quadrúpede, pesos e animações idle/run/jump. Modelo legado e compras preservados; acessórios e pão ainda não homologados. [Ficha técnica](assets/breeds/pipoca-r3-manifest.json). [Licença comercial do plano gratuito](https://help.meshy.ai/en/articles/16102098-can-i-use-meshy-assets-commercially).
+
+## Doberman R2 · piloto 3D CR025
+Modelo original Mint Doberman Pinscher Dog, CC0 1.0 (https://mint.gg/free-3d-models/doberman-pinscher-dog ; https://creativecommons.org/publicdomain/zero/1.0/). Rig quadrúpede, pesos e animações idle/run/jump originais, adaptação Blender; detalhes e evidências em assets/breeds/doberman-r2-manifest.json e DOBERMAN-CREDITS.md. Acessórios e pão permanecem desativados até encaixe validado.
+
+## V25b — Design integrada
+Doberman R2 CC0 conforme DOBERMAN-CREDITS.md; pelagens derivadas dos mapas originais CC0 Grab3D Golden e Dachshund; encaixes geométricos originais específicos de Salsicha e Pipoca r3. O grupo fictício de Subida e corredor anônimo de Copacabana reutilizam os rigs civis licenciados e malhas originais; comemoração final vetorial original, sem música.
+
+## Final feliz · praia do Rio (CR025)
+Sequência original renderizada em Blender, sem música ou faixa de terceiros. Caramelo: Grab3D Chocolate Labrador Retriever rigged, CC0 1.0, https://grab3d.com/models/animals/labrador-retriever/ (pelagem original Caramelo do projeto e animação wag-tail). Pipoca R3: Model created with Meshy, CC BY 4.0, https://www.meshy.ai/ e https://creativecommons.org/licenses/by/4.0/; rig, materiais e animação adaptados conforme ficha `assets/breeds/pipoca-r3-manifest.json`. Cenário E3a existente: palmeiras Coconut Palm e Royal Palm por Vinish.dev, CC BY 4.0; texturas Poly Haven CC0 e horizonte Copernicus GLO-30, com atribuição e disclaimer completos em `../premium-v17b/licenses/Rio-DEM-Attribution.json` e `../premium-v17b/licenses/CREDITOS-ORLA-E3-GLB.md`. Óculos, coreografia, iluminação, coração e câmera: criações originais para esta cena.
+
+Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+
+## Shiba Inu R3 · piloto 3D CR026
+Modelo original Mint Shiba Inu Dog, CC0 1.0 (https://mint.gg/free-3d-models/shiba-inu-dog ; https://creativecommons.org/publicdomain/zero/1.0/). Rig quadrúpede, pesos e animações idle/run/jump originais, adaptação Blender; detalhes e evidências em assets/breeds/shiba-r3-manifest.json e SHIBA-CREDITS.md. Acessórios e pão permanecem desativados até encaixe validado.
+
+## V26 — captura policial
+Extensão cômica original em Blender sobre cena colonial licenciada já aprovada; quatro segundos, sem áudio e sem ferimentos.
+
+## CR027 piloto de cinco raças 3D (CC0)
+- Chihuahua: [Mint](https://mint.gg/free-3d-models/chihuahua-dog), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Topologia e rig adaptados no Blender, clips originais; [manifesto e provas](assets/breeds/chihuahua-dog-r2-manifest.json). Compra virtual habilitada apenas após prévia válida. Acessórios e pão ainda não homologados.
+- Greyhound inglês: [Mint](https://mint.gg/free-3d-models/greyhound-dog), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Topologia e rig adaptados no Blender, clips originais; [manifesto e provas](assets/breeds/greyhound-dog-r2-manifest.json). Compra virtual habilitada apenas após prévia válida. Acessórios e pão ainda não homologados.
+- Staffordshire Bull Terrier: [Mint](https://mint.gg/free-3d-models/staffordshire-bull-terrier), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Topologia e rig adaptados no Blender, clips originais; [manifesto e provas](assets/breeds/staffordshire-bull-terrier-r2-manifest.json). Compra virtual habilitada apenas após prévia válida. Acessórios e pão ainda não homologados.
+- Chow Chow: [Mint](https://mint.gg/free-3d-models/chow-chow-dog), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Topologia e rig adaptados no Blender, clips originais; [manifesto e provas](assets/breeds/chow-chow-dog-r2-manifest.json). Compra virtual habilitada apenas após prévia válida. Acessórios e pão ainda não homologados.
+- Poodle: [Mint](https://mint.gg/free-3d-models/poodle-dog), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Topologia e rig adaptados no Blender, clips originais; [manifesto e provas](assets/breeds/poodle-dog-r2-manifest.json). Compra virtual habilitada apenas após prévia válida. Acessórios e pão ainda não homologados.
+
+### Cenas inéditas de praia — estudo V26
+Quatro animações originais Blender em versão de estudo, a partir da praia E3 e rigs/modelos já presentes e creditados acima. Texturas originais do modelo civil e areia da Orla, materiais e enquadramentos adaptados; personagens fictícios. Não reutiliza os filmes aprovados da poça ou cambalhota.
+
+## V27 — Pipoca corrida R4c (candidata)
+Mesma malha e três imagens Meshy CC BY4.0, corrida original adaptada em Blender R4c; acessórios aguardam encaixe, R3 permanece disponível. Filme policial R6 extensão original 5s, sem áudio; clipe anterior intacto.
